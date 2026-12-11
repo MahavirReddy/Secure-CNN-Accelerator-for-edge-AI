@@ -1,0 +1,179 @@
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Sat Nov 21 11:06:16 2026
+| Host         : SS6222 running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file Zedboard_Top_control_sets_placed.rpt
+| Design       : Zedboard_Top
+| Device       : xc7z020
+-----------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |   101 |
+|    Minimum number of control sets                        |   101 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |   287 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |   101 |
+| >= 0 to < 4        |     2 |
+| >= 4 to < 6        |    34 |
+| >= 6 to < 8        |    25 |
+| >= 8 to < 10       |    23 |
+| >= 10 to < 12      |     5 |
+| >= 12 to < 14      |     1 |
+| >= 14 to < 16      |     0 |
+| >= 16              |    11 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |            7172 |         2278 |
+| No           | No                    | Yes                    |              20 |            7 |
+| No           | Yes                   | No                     |             455 |          194 |
+| Yes          | No                    | No                     |             960 |          235 |
+| Yes          | No                    | Yes                    |             217 |           64 |
+| Yes          | Yes                   | No                     |             161 |           51 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++--------------+----------------------------------------------------------------------+----------------------------------------------------------------------------------+------------------+----------------+
+| Clock Signal |                             Enable Signal                            |                                 Set/Reset Signal                                 | Slice Load Count | Bel Load Count |
++--------------+----------------------------------------------------------------------+----------------------------------------------------------------------------------+------------------+----------------+
+|  clk_sys     | u_soc/cpu_inst/execute_inst/u_cnn/FSM_sequential_cnn_state_reg[0][0] | rst_sync[2]                                                                      |                1 |              3 |
+|  clk_sys     |                                                                      | arst                                                                             |                1 |              3 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[1005]_i_1_n_0 |                3 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[911]_i_1_n_0  |                3 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[903]_i_1_n_0  |                2 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[850]_i_1_n_0  |                3 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[933]_i_1_n_0  |                3 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[10]_i_1_n_0   |                3 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[941]_i_1_n_0  |                1 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[998]_i_1_n_0  |                3 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[927]_i_1_n_0  |                2 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[128]_i_1_n_0  |                1 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[977]_i_1_n_0  |                4 |              4 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/ai[3]_i_1_n_0             | rst_sync[2]                                                                      |                1 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[167]_i_1_n_0  |                3 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[225]_i_1_n_0  |                4 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[365]_i_1_n_0  |                1 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[976]_i_1_n_0  |                2 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[429]_i_1_n_0  |                2 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[901]_i_1_n_0  |                2 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[742]_i_1_n_0  |                1 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[931]_i_1_n_0  |                4 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[770]_i_1_n_0  |                2 |              4 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/pred[3]_i_1_n_0           | rst_sync[2]                                                                      |                2 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[994]_i_1_n_0  |                3 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[961]_i_1_n_0  |                2 |              4 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[973]_i_1_n_0  |                3 |              5 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[166]_i_1_n_0  |                4 |              5 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[847]_i_1_n_0  |                2 |              5 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[450]_i_1_n_0  |                1 |              5 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/drain[4]_i_1_n_0          | rst_sync[2]                                                                      |                2 |              5 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/dg[4]_i_1_n_0             | rst_sync[2]                                                                      |                2 |              5 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[963]_i_1_n_0  |                2 |              5 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[932]_i_1_n_0  |                3 |              5 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[9]_i_1_n_0    |                2 |              5 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[774]_i_1_n_0  |                2 |              5 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/E[0]                                     | rst_sync[2]                                                                      |                1 |              6 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/bq[873]_i_1_n_0                       |                3 |              6 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/bq[967]_i_1_n_0                       |                4 |              6 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/FSM_sequential_cnn_state_reg[2]_4[0]     | rst_sync[2]                                                                      |                1 |              6 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[1008]_i_1_n_0 |                3 |              6 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/FSM_sequential_cnn_state_reg[2]_6[0]     | rst_sync[2]                                                                      |                3 |              6 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/FSM_sequential_cnn_state_reg[2]_5[0]     | rst_sync[2]                                                                      |                1 |              6 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[451]_i_1_n_0  |                4 |              6 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/FSM_sequential_cnn_state_reg[2]_9[0]     | rst_sync[2]                                                                      |                2 |              6 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/FSM_sequential_cnn_state_reg[2]_8[0]     | rst_sync[2]                                                                      |                2 |              6 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[899]_i_1_n_0  |                3 |              6 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[834]_i_1_n_0  |                4 |              6 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[863]_i_1_n_0  |                2 |              6 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[960]_i_1_n_0  |                3 |              6 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[964]_i_1_n_0  |                2 |              6 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/FSM_sequential_cnn_state_reg[2]_3[0]     | rst_sync[2]                                                                      |                1 |              6 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/u_cnn/st[2]                              | rst_sync[2]                                                                      |                2 |              6 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/u_cnn/E[0]                               | rst_sync[2]                                                                      |                1 |              6 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/FSM_sequential_cnn_state_reg[2]_7[0]     | rst_sync[2]                                                                      |                2 |              6 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[1003]_i_1_n_0 |                3 |              7 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[805]_i_1_n_0  |                5 |              7 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[866]_i_1_n_0  |                3 |              7 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[960]_i_2_n_0  |                6 |              7 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/px1_out                   | rst_sync[2]                                                                      |                2 |              7 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/py2_out                   | rst_sync[2]                                                                      |                3 |              7 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[782]_i_1_n_0  |                4 |              8 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/g_rq[15].rq12_reg[15]__0[47]          |                1 |              8 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/g_rq[11].rq12_reg[11]__0[47]          |                1 |              8 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/g_rq[12].rq12_reg[12]__0[47]          |                1 |              8 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/g_rq[13].rq12_reg[13]__0[47]          |                2 |              8 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/g_rq[14].rq12_reg[14]__0[47]          |                1 |              8 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/g_rq[3].rq12_reg[3]__0[47]            |                1 |              8 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/g_rq[4].rq12_reg[4]__0[47]            |                2 |              8 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/g_rq[5].rq12_reg[5]__0[47]            |                1 |              8 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/g_rq[6].rq12_reg[6]__0[47]            |                2 |              8 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/g_rq[7].rq12_reg[7]__0[47]            |                1 |              8 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/g_rq[8].rq12_reg[8]__0[47]            |                1 |              8 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/g_rq[9].rq12_reg[9]__0[47]            |                3 |              8 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/g_rq[1].rq12_reg[1]__0[47]            |                2 |              8 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/g_rq[2].rq12_reg[2]__0[47]            |                2 |              8 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/g_rq[0].rq12_reg[0]__0[47]            |                1 |              8 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/g_rq[10].rq12_reg[10]__0[47]          |                1 |              8 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/s3_dense                              |                2 |              9 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[969]_i_1_n_0  |                6 |              9 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[935]_i_1_n_0  |                5 |              9 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/wr_en[8]_i_1_n_0                      |                3 |              9 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/c[8]_i_1_n_0              | rst_sync[2]                                                                      |                3 |              9 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/og_score0                 | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/L[dense]_i_1_n_0                      |                3 |              9 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[1002]_i_1_n_0 |                3 |             10 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[997]_i_1_n_0  |                6 |             11 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[966]_i_1_n_0  |                7 |             11 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[970]_i_1_n_0  |                6 |             11 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out_inferred__27/bq[594]_i_1_n_0  |                5 |             11 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/didx[10]_i_1_n_0          | rst_sync[2]                                                                      |                6 |             12 |
+|  clk_sys     |                                                                      | rst_sync[2]                                                                      |                6 |             17 |
+|  clk_sys     |                                                                      | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/L_reg[dense]__0                       |                6 |             19 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/L[dense]_i_1_n_0          | rst_sync[2]                                                                      |                7 |             19 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/og_wbase[10]_i_1_n_0      | rst_sync[2]                                                                      |                5 |             20 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_1_in                    | rst_sync[2]                                                                      |                7 |             26 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/best_i[3]_i_1_n_0         | rst_sync[2]                                                                      |                7 |             36 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/pm                        |                                                                                  |               36 |            128 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/wr_be                     | rst_sync[2]                                                                      |               48 |            152 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/scores[0][31]_i_1_n_0     |                                                                                  |               71 |            320 |
+|  clk_sys     | u_soc/cpu_inst/execute_inst/u_cnn/u_engine/tg_reg[10][v_n_0_]        |                                                                                  |              128 |            512 |
+|  clk_sys     |                                                                      |                                                                                  |             2278 |           7217 |
++--------------+----------------------------------------------------------------------+----------------------------------------------------------------------------------+------------------+----------------+
+
+

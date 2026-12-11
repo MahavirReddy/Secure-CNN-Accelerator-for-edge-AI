@@ -1,0 +1,108 @@
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (win64) Build 2708876 Wed Nov  6 21:40:23 MST 2019
+| Date         : Sat Nov 21 11:11:15 2026
+| Host         : SS6222 running 64-bit major release  (build 9200)
+| Command      : report_methodology -file Zedboard_Top_methodology_drc_routed.rpt -pb Zedboard_Top_methodology_drc_routed.pb -rpx Zedboard_Top_methodology_drc_routed.rpx
+| Design       : Zedboard_Top
+| Device       : xc7z020clg484-1
+| Speed File   : -1
+| Design State : Fully Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+             Max violations: <unlimited>
+             Violations found: 14
++-----------+----------+-------------------------------+------------+
+| Rule      | Severity | Description                   | Violations |
++-----------+----------+-------------------------------+------------+
+| LUTAR-1   | Warning  | LUT drives async reset alert  | 1          |
+| SYNTH-9   | Warning  | Small multiplier              | 4          |
+| SYNTH-11  | Warning  | DSP output not registered     | 1          |
+| TIMING-18 | Warning  | Missing input or output delay | 8          |
++-----------+----------+-------------------------------+------------+
+
+2. REPORT DETAILS
+-----------------
+LUTAR-1#1 Warning
+LUT drives async reset alert  
+LUT cell rst_sync[2]_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) rst_sync_reg[0]/PRE, rst_sync_reg[1]/PRE, rst_sync_reg[2]/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+SYNTH-9#1 Warning
+Small multiplier  
+Detected multiplier at u_soc/cpu_inst/execute_inst/u_cnn/u_engine/s3_gbase_reg[1]_i_1 of size 7x5, it is implemented as LUTs due to its small size. To force the multiplier onto a DSP block, use the USE_DSP48 attribute.
+Related violations: <none>
+
+SYNTH-9#2 Warning
+Small multiplier  
+Detected multiplier at u_soc/cpu_inst/execute_inst/u_cnn/u_engine/s3_gbase_reg[5]_i_1 of size 7x5, it is implemented as LUTs due to its small size. To force the multiplier onto a DSP block, use the USE_DSP48 attribute.
+Related violations: <none>
+
+SYNTH-9#3 Warning
+Small multiplier  
+Detected multiplier at u_soc/cpu_inst/execute_inst/u_cnn/u_engine/s3_gbase_reg[6]_i_1 of size 7x5, it is implemented as LUTs due to its small size. To force the multiplier onto a DSP block, use the USE_DSP48 attribute.
+Related violations: <none>
+
+SYNTH-9#4 Warning
+Small multiplier  
+Detected multiplier at u_soc/cpu_inst/execute_inst/u_cnn/u_engine/s3_gbase_reg[6]_i_3 of size 7x5, it is implemented as LUTs due to its small size. To force the multiplier onto a DSP block, use the USE_DSP48 attribute.
+Related violations: <none>
+
+SYNTH-11#1 Warning
+DSP output not registered  
+DSP instance u_soc/cpu_inst/execute_inst/u_cnn/u_engine/p_0_out is not fully pipelined on the output side. MREG/PREG are not used.
+Related violations: <none>
+
+TIMING-18#1 Warning
+Missing input or output delay  
+An output delay is missing on LD[0] relative to clock(s) GCLK
+Related violations: <none>
+
+TIMING-18#2 Warning
+Missing input or output delay  
+An output delay is missing on LD[1] relative to clock(s) GCLK
+Related violations: <none>
+
+TIMING-18#3 Warning
+Missing input or output delay  
+An output delay is missing on LD[2] relative to clock(s) GCLK
+Related violations: <none>
+
+TIMING-18#4 Warning
+Missing input or output delay  
+An output delay is missing on LD[3] relative to clock(s) GCLK
+Related violations: <none>
+
+TIMING-18#5 Warning
+Missing input or output delay  
+An output delay is missing on LD[4] relative to clock(s) GCLK
+Related violations: <none>
+
+TIMING-18#6 Warning
+Missing input or output delay  
+An output delay is missing on LD[5] relative to clock(s) GCLK
+Related violations: <none>
+
+TIMING-18#7 Warning
+Missing input or output delay  
+An output delay is missing on LD[6] relative to clock(s) GCLK
+Related violations: <none>
+
+TIMING-18#8 Warning
+Missing input or output delay  
+An output delay is missing on LD[7] relative to clock(s) GCLK
+Related violations: <none>
+
+
