@@ -15,7 +15,8 @@
 **/.Xil/
 cache/
 *.cache/
-runs/
-sim/
-hw/
-ip_user_files/
+cnn_soc.cache/
+cnn_soc.hw/
+cnn_soc.ip_user_files/
+cnn_soc.runs/
+cnn_soc.sim/
